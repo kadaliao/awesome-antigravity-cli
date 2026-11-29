@@ -53,3 +53,4 @@ Antigravity CLI shares the same agent harness as Antigravity 2.0 and supports Ag
 ## Utilities
 
 - [antigravity-cli-statusline](https://github.com/AndyAWD/antigravity-cli-statusline) - Cross-platform statusline skill showing API quota, token usage, Git branch, and system resources.
+- [agy-tokensaver](https://github.com/menscho/agy-tokensaver) - Zero-dependency Python plugin for Antigravity (`agy` CLI & Desktop) with cache-aware Auto-Handoff, Gemini 4 cache protection, fail-open read guards, and 5 batched MCP/CLI tools.
